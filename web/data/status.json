@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23T05:42:01+00:00",
-  "duration_seconds": 0.245,
+  "generated_at": "2026-12-23T13:29:59+00:00",
+  "duration_seconds": 0.294,
   "scope": "standard",
   "max_workers": 6,
   "watch_items": 22,
@@ -8,15 +8,15 @@
   "active_deals": 0,
   "new_deals": 0,
   "phases": {
-    "gather": 0.24,
-    "detect": 0.003
+    "gather": 0.289,
+    "detect": 0.004
   },
   "connectors": {
     "eBay": {
       "calls": 22,
       "offers": 0,
       "errors": 0,
-      "seconds": 1.43
+      "seconds": 1.724
     }
   },
   "sources": [
