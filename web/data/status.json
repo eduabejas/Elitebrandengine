@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-30T05:53:08+00:00",
-  "duration_seconds": 0.164,
+  "generated_at": "2026-12-30T13:58:38+00:00",
+  "duration_seconds": 0.256,
   "scope": "standard",
   "max_workers": 6,
   "watch_items": 22,
@@ -8,7 +8,7 @@
   "active_deals": 0,
   "new_deals": 0,
   "phases": {
-    "gather": 0.159,
+    "gather": 0.251,
     "detect": 0.003
   },
   "connectors": {
@@ -16,7 +16,7 @@
       "calls": 22,
       "offers": 0,
       "errors": 0,
-      "seconds": 0.942
+      "seconds": 1.488
     }
   },
   "sources": [
